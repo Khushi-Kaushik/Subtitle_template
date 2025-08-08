@@ -1,12 +1,73 @@
-# React + Vite
+Subtitle Template Preview & Store
+A React application component to browse, preview, and purchase professional subtitle templates with dynamic live previews and interactive UI.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+*Features*
 
-Currently, two official plugins are available:
+- Toggle between views:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Card View: Browse all purchased subtitle templates in a clean card layout.
 
-## Expanding the ESLint configuration
+- Preview Mode: Live preview of subtitle templates styled exactly as they would appear on videos.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Subtitle Styles: Multiple customizable styles such as classic, backdrop, highlight, glow, and mono, each with unique visual flair.
+
+- Interactive UI Elements:
+
+  -Play/pause preview toggles.
+
+  -Animated backgrounds simulating video content.
+
+  -Action buttons for editing, downloading, and sharing subtitles (icons present, actions to be implemented).
+
+  -Dynamic badges and status indicators for purchased/free templates.
+
+  -Responsive design with modern TailwindCSS styling.
+
+-> Technologies Used
+
+~ React — Functional components & hooks (useState)
+
+~ Context API — For global state management of cart and purchased templates (useCart)
+
+~ TailwindCSS — Utility-first CSS framework for styling and animations
+
+~ Lucide React — Icon library for clean, customizable SVG icons
+
+-->Getting Started<--
+
+*Prerequisites*
+
+- Node.js (v14 or above recommended)
+
+- npm or yarn package manager
+
+#Installation
+
+Clone the repository:
+
+bash
+Copy
+Edit
+git clone https://github.com/yourusername/subtitle-template-preview.git
+cd subtitle-template-preview
+Install dependencies:
+
+bash
+Copy
+Edit
+npm install
+
+#or
+
+yarn install
+Run the development server:
+
+bash
+Copy
+Edit
+npm start
+
+#or
+
+yarn start
+Open http://localhost:3000 to view in your browser.
