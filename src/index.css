@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+
+/* Classic: clean white text */
+.classic {
+  color: white;
+  font-size: 1.2rem;
+  text-shadow: none;
+}
+
+/* Backdrop: white text on dark semi-transparent background */
+.backdrop {
+  color: white;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+/* Highlight: black text with yellow highlight */
+.highlight {
+  color: black;
+  background: yellow;
+  padding: 4px 8px;
+  font-weight: bold;
+}
+
+/* Glow: neon glow effect */
+.glow {
+  color: #39ff14;
+  text-shadow:
+    0 0 5px #39ff14,
+    0 0 10px #39ff14,
+    0 0 20px #39ff14,
+    0 0 40px #39ff14;
+  font-weight: bold;
+}
+
+/* Mono: monospaced typewriter style */
+.mono {
+  color: white;
+  font-family: "Courier New", Courier, monospace;
+  border: 1px solid white;
+  padding: 4px 8px;
+}
+
